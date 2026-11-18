@@ -72,7 +72,7 @@ Questa repository adotta una distinzione netta tra software e contenuti:
 
 - **Codice Sorgente ed Architettura Web:** Copyright (C) 2026 **Daniele
   Mondora**. Distribuito sotto licenza
-  **[GNU Affero General Public License v3.0 (AGPL-3.0-or-later)](LICENSE)**.
+  **[GNU Affero General Public License v3.0 (AGPL-3.0-or-later)](LICENSE.txt)**.
   Chiunque modifichi o utilizzi questo codice per erogare servizi di rete è
   tenuto a rilasciare le proprie modifiche sotto la medesima licenza.
 
