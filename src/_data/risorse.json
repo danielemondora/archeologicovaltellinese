@@ -1,148 +1,220 @@
 {
   "links": [
     {
-      "name": "Inventario delle Stele in Europa",
-      "url": "http://www.ssdi.ch",
-      "description": "",
-      "location": ""
+      "category": "Valtellina e territorio",
+      "items": [
+        {
+          "name": "Parco Incisioni Rupestri di Grosio e Grosotto",
+          "url": "http://parcoincisionigrosio.it",
+          "description": "Parco istituito nel 1978 sul Dosso dei Castelli per tutelare la Rupe Magna, la roccia incisa più grande delle Alpi con oltre 5000 figure, scoperta nel 1966 da Davide Pace, fondatore dell'Istituto.",
+          "location": "Grosio (SO)"
+        },
+        {
+          "name": "Società Storica Valtellinese",
+          "url": "http://www.storicavaltellinese.it",
+          "description": "Sito ufficiale dell'associazione che promuove la ricerca storica sulla Valtellina; pubblica il Bollettino della Società Storica Valtellinese.",
+          "location": "Sondrio (SO)"
+        },
+        {
+          "name": "Centro Studi Storici Alta Valtellina",
+          "url": "http://www.cssav.it",
+          "description": "Progetto culturale per il recupero, il riordino e la valorizzazione degli archivi storici dell'Alta Valtellina; cura il Bollettino Storico Alta Valtellina e progetti di ricerca locale.",
+          "location": "Bormio (SO)"
+        },
+        {
+          "name": "Sistema Museale della Valtellina",
+          "url": "https://www.sistemamusealevaltellina.it",
+          "description": "Rete museale nata su iniziativa della Provincia di Sondrio per coordinare, sviluppare e valorizzare i musei locali, dal Museo Valtellinese di Storia e Arte all'Antiquarium Tellinum di Teglio.",
+          "location": "Sondrio (SO)"
+        },
+        {
+          "name": "IDEVV - Istituto di Dialettologia e di Etnografia valtellinese e valchiavennasca",
+          "url": "https://istitutodevv.it/",
+          "description": "Promuove lo studio dei dialetti e della cultura tradizionale valtellinese e valchiavennasca; pubblica dizionari dialettali e la collana Atti e documenti. Sede legale presso la Biblioteca Civica Pio Rajna.",
+          "location": "Sondrio (SO)"
+        },
+        {
+          "name": "Ad Fontes - Associazione culturale",
+          "url": "http://www.adfontes.it/",
+          "description": "Associazione di promozione sociale attiva nella cultura e nella storia valtellinese: mostre, progetti, eventi e recensioni bibliografiche.",
+          "location": "Morbegno (SO)"
+        },
+        {
+          "name": "Comune di Teglio",
+          "url": "http://www.comune.teglio.so.it",
+          "description": "Portale istituzionale del Comune ove ha sede legale l'Istituto Archeologico Valtellinese, presso Palazzo Besta.",
+          "location": "Teglio (SO)"
+        },
+        {
+          "name": "Paesi di Valtellina e Valchiavenna",
+          "url": "https://www.paesidivaltellina.eu",
+          "description": "Sito di Massimo Dei Cas dedicato a sentieri, paesi, storia, leggende e tradizioni della provincia di Sondrio, con una ricca bibliografia locale.",
+          "location": "Provincia di Sondrio (SO)"
+        },
+        {
+          "name": "Magnifica Comunità di Cadore",
+          "url": "http://www.magnificacomunitadicadore.it",
+          "description": "Ente pubblico costituito dall'unione dei 22 comuni cadorini, erede della storia unitaria della regione; il museo espone i reperti archeologici degli scavi di Lagole di Calalzo e della Valle di Cadore.",
+          "location": "Pieve di Cadore (BL)"
+        },
+        {
+          "name": "Società Storica Valposchiavo",
+          "url": "https://www.ssvp.ch/",
+          "description": "Promuove dal 1996 lo studio e la divulgazione del passato della Valposchiavo: ricerca storica, museo e centro di documentazione a Brusio e Poschiavo.",
+          "location": "Poschiavo (Svizzera)"
+        }
+      ]
     },
     {
-      "name": "Parco Incisioni Rupestri di Grosio e Grosotto",
-      "url": "http://parcoincisionigrosio.it",
-      "description": "",
-      "location": "SO"
+      "category": "Arte rupestre e preistoria",
+      "items": [
+        {
+          "name": "Inventario delle Stele in Europa (SSDI)",
+          "url": "http://www.ssdi.ch",
+          "description": "Inventario svizzero dei monumenti in pietra (Schweizerisches Steindenkmäler-Inventar): incisioni rupestri, megaliti, dolmen, allineamenti, pietre coppellate e pietre segnaletiche.",
+          "location": "Svizzera"
+        },
+        {
+          "name": "Archeocamuni",
+          "url": "http://www.archeocamuni.it",
+          "description": "Servizi didattici e visite guidate per le scuole nei parchi con arte rupestre della Valcamonica, in particolare il Parco Nazionale delle Incisioni Rupestri di Naquane, con laboratori di preistoria e archeologia sperimentale.",
+          "location": "Capodiponte (BS)"
+        },
+        {
+          "name": "MUPRE - Museo Nazionale della Preistoria della Valle Camonica",
+          "url": "http://www.mupre.capodiponte.beniculturali.it/index",
+          "description": "Museo nazionale ospitato dal 2014 in Villa Agostani, nel centro storico di Capo di Ponte; espone i reperti preistorici valcamonici, dai Massi di Cemmo all'età romana.",
+          "location": "Capodiponte (BS)"
+        },
+        {
+          "name": "Le Orme dell'Uomo - Footsteps of Man",
+          "url": "https://www.rupestre.net/orme/orme1.html",
+          "description": "Cooperativa archeologica di Valcamonica specializzata in archeologia rupestre: riviste, ricerche e campagne estive internazionali di documentazione aperte a studiosi e appassionati.",
+          "location": "Valcamonica (BS)"
+        },
+        {
+          "name": "TRACCE - Online Rock Art Bulletin",
+          "url": "https://www.rupestre.net/tracce/",
+          "description": "Bollettino online di arte rupestre attivo dal 1996 (ISSN 2281-972X), edito dalla cooperativa Le Orme dell'Uomo di Valcamonica.",
+          "location": "Valcamonica (BS)"
+        },
+        {
+          "name": "Pietre d'Abruzzo",
+          "url": "http://edoardomicati.blogspot.com/",
+          "description": "Blog del ricercatore Edoardo Micati dedicato ai segni lasciati dall'uomo sulle montagne d'Abruzzo: incisioni, eremi, capanne e architetture pastorali in pietra.",
+          "location": "Abruzzo"
+        },
+        {
+          "name": "Archeologia Sperimentale",
+          "url": "http://www.archeologiasperimentale.it/",
+          "description": "Laboratorio di archeologia sperimentale a cura di Alfio Tomaselli: scheggiatura della selce, accensione del fuoco, propulsore e fusione dei metalli, con corsi, stage e campi scuola sulla preistoria.",
+          "location": ""
+        },
+        {
+          "name": "IIPP - Istituto Italiano di Preistoria e Protostoria",
+          "url": "https://www.iipp.it/",
+          "description": "Ente morale che promuove e valorizza gli studi di preistoria e protostoria in Italia attraverso convegni, mostre, riviste e progetti di ricerca.",
+          "location": "Firenze (FI)"
+        }
+      ]
     },
     {
-      "name": "Società Storica Valtellinese",
-      "url": "http://www.storicavaltellinese.it",
-      "description": "",
-      "location": "SO"
+      "category": "Musei e ricerca",
+      "items": [
+        {
+          "name": "Museo Archeologico dell'Alto Adige",
+          "url": "https://www.iceman.it/it",
+          "description": "Museo archeologico provinciale, ospita la mummia del Similaun (Ötzi) e i reperti dell'Uomo venuto dal ghiaccio.",
+          "location": "Bolzano (BZ)"
+        },
+        {
+          "name": "Ötzi / Iceman - Eurac Research",
+          "url": "http://iceman.eurac.edu/",
+          "description": "Sito dell'Istituto per lo studio delle mummie dell'Eurac Research: ricerche e analisi sulla mummia dell'Uomo del Similaun.",
+          "location": "Bolzano (BZ)"
+        },
+        {
+          "name": "Museo Retico di Coira - Rätisches Museum",
+          "url": "https://raetischesmuseum.gr.ch/it/Seiten/welcome.aspx",
+          "description": "Museo cantonale dei Grigioni dedicato all'archeologia retica e alla storia culturale alpina, dalla preistoria all'età moderna.",
+          "location": "Coira / Chur (Svizzera)"
+        }
+      ]
     },
     {
-      "name": "Centro Studi Storici Alta Valtellina - Bormio",
-      "url": "http://www.cssav.it",
-      "description": "",
-      "location": "SO"
+      "category": "Associazioni archeologiche",
+      "items": [
+        {
+          "name": "FederArcheo - Federazione italiana fra le Associazioni operanti nel campo della ricerca archeologica",
+          "url": "http://www.federarcheo.it/",
+          "description": "Federazione nazionale delle associazioni di volontariato archeologico.",
+          "location": "Udine (UD)"
+        },
+        {
+          "name": "Società Friulana di Archeologia - odv",
+          "url": "http://www.archeofriuli.it/",
+          "description": "Associazione di volontariato con sede nella Torre di Porta Villalta a Udine; promuove la conoscenza del patrimonio archeologico friulano e pubblica i Quaderni Friulani di Archeologia.",
+          "location": "Udine (UD)"
+        },
+        {
+          "name": "GACom - Gruppo Archeologico Comasco \"Ulisse Buzzi\"",
+          "url": "https://www.gacom.it/",
+          "description": "Gruppo di volontariato nato a Como nel 1987 per la salvaguardia, lo studio e la valorizzazione del patrimonio archeologico del territorio comasco; pubblica la rivista \"Archeologia. Il passato presente\".",
+          "location": "Mariano Comense (CO)"
+        },
+        {
+          "name": "Gruppi Archeologici d'Italia",
+          "url": "http://www.gruppiarcheologici.org",
+          "description": "Associazione nazionale di volontariato culturale che coordina dal 1965 i gruppi archeologici italiani per la tutela e la valorizzazione del patrimonio archeologico.",
+          "location": "Roma (RM)"
+        },
+        {
+          "name": "Centro Studi Triplice Cinta",
+          "url": "https://www.centro-studi-triplice-cinta.com/",
+          "description": "Raccoglie e cataloga la documentazione internazionale sul simbolo della triplice cinta, frequente anche nelle incisioni rupestri e nei sagrati valtellinesi.",
+          "location": ""
+        }
+      ]
     },
     {
-      "name": "Sistema Museale della Valtellina",
-      "url": "https://www.sistemamusealevaltellina.it",
-      "description": "",
-      "location": "SO"
+      "category": "Riviste e portali online",
+      "items": [
+        {
+          "name": "ArcheoMedia",
+          "url": "http://www.archeomedia.net",
+          "description": "Rivista gratuita di archeologia online (c/o Mediares S.c.): scoperte, convegni, pubblicazioni e segnalazioni di siti archeologici italiani.",
+          "location": "Torino (TO)"
+        },
+        {
+          "name": "ArchaeoReporter",
+          "url": "http://www.archaeoreporter.com",
+          "description": "Testata giornalistica online di archeologia (registrazione Tribunale di Padova): notizie e approfondimenti su scoperte, mostre e musei in Italia e nel mondo.",
+          "location": "Padova (PD)"
+        },
+        {
+          "name": "Antikitera.net",
+          "url": "http://www.antikitera.net",
+          "description": "Portale italiano di archeologia, scienza e mistero, con notizie e una ricca rassegna di link di archeologia.",
+          "location": ""
+        }
+      ]
     },
     {
-      "name": "Istituto di dialettologia ed etnografia Valtellinese e Valchiavennasca",
-      "url": "https://istitutodevv.it/",
-      "description": "",
-      "location": "SO"
-    },
-    {
-      "name": "Archeocamuni",
-      "url": "http://www.archeocamuni.it",
-      "description": "Gestione di servizi destinati alla scuola nell'ambito della fruizione del patrimonio archeologico e naturalistico Camuno",
-      "location": ""
-    },
-    {
-      "name": "MUPRE - Museo Nazionale della Preistoria della Valcamonica",
-      "url": "http://www.mupre.capodiponte.beniculturali.it/index",
-      "description": "",
-      "location": "BS"
-    },
-    {
-      "name": "Società Archeologica Comense",
-      "url": "https://www.gacom.it/",
-      "description": "",
-      "location": "CO"
-    },
-    {
-      "name": "Società Friulana di Archeologia",
-      "url": "http://www.archeofriuli.it/",
-      "description": "",
-      "location": ""
-    },
-    {
-      "name": "Pietre d' Abruzzo",
-      "url": "http://edoardomicati.blogspot.com/",
-      "description": "Blog di Edoardo Micati relativo alla ricerca dei segni dell'uomo sulle montagne d'Abruzzo",
-      "location": ""
-    },
-    {
-      "name": "Archeologia sperimentale",
-      "url": "http://www.archeologiasperimentale.it/",
-      "description": "",
-      "location": ""
-    },
-    {
-      "name": "Museo archeologico dell'Alto Adige",
-      "url": "https://www.iceman.it/it",
-      "description": "",
-      "location": "BZ"
-    },
-    {
-      "name": "Museo Retico di Coira - Ratisches Museum",
-      "url": "https://raetischesmuseum.gr.ch/it/Seiten/welcome.aspx",
-      "description": "",
-      "location": "Svizzera"
-    },
-    {
-      "name": "Otzi / Iceman",
-      "url": "http://iceman.eurac.edu/",
-      "description": "",
-      "location": ""
-    },
-    {
-      "name": "Federazione Italiana Associazioni Archeologiche",
-      "url": "http://www.federarcheo.it/",
-      "description": "",
-      "location": ""
-    },
-    {
-      "name": "Archaeoreporter",
-      "url": "http://www.archaeoreporter.com",
-      "description": "Rivista on line di Arte Preistorica",
-      "location": ""
-    },
-    {
-      "name": "Archeomedia",
-      "url": "http://www.archeomedia.net",
-      "description": "Rivista on line di Arte Preistorica",
-      "location": ""
-    },
-    {
-      "name": "Antikitera",
-      "url": "http://www.antikitera.net",
-      "description": "Rivista on line di Arte Preistorica",
-      "location": ""
-    },
-    {
-      "name": "Gruppi archeologici d'Italia",
-      "url": "http://www.gruppiarcheologici.org",
-      "description": "",
-      "location": ""
-    },
-    {
-      "name": "Ad fontes - Associazione culturale",
-      "url": "http://www.adfontes.it/",
-      "description": "",
-      "location": "SO"
-    },
-    {
-      "name": "Comune di Teglio",
-      "url": "http://www.comune.teglio.so.it",
-      "description": "",
-      "location": "SO"
-    },
-    {
-      "name": "Magnifica Comunità di Cadore di Pieve di Cadore",
-      "url": "http://www.magnificacomunitadicadore.it",
-      "description": "",
-      "location": "BL"
-    },
-    {
-      "name": "Società Storica Val Poschiavo",
-      "url": "https://www.ssvp.ch/",
-      "description": "",
-      "location": "Svizzera"
+      "category": "Istituzioni e tutela",
+      "items": [
+        {
+          "name": "SABAP per le province di Como, Lecco, Sondrio e Varese",
+          "url": "https://sabapcolc.cultura.gov.it/",
+          "description": "Soprintendenza Archeologia, Belle Arti e Paesaggio competente per il territorio della provincia di Sondrio: notizie su tutela, scavi e beni archeologici.",
+          "location": ""
+        },
+        {
+          "name": "Archeologia in Lombardia",
+          "url": "https://archeologiainlombardia.cultura.gov.it/",
+          "description": "Portale dell'archeologia lombarda a cura delle Soprintendenze: documentazione archeologica, società archeologiche operanti in regione e risorse online.",
+          "location": "Lombardia"
+        }
+      ]
     }
   ]
 }
